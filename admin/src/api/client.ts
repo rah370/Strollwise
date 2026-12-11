@@ -4,8 +4,8 @@
  * access. Empty `VITE_API_URL` means same-origin (Vite proxies `/api`).
  */
 export const API_URL = (import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '')
-/** Render free-tier cold starts commonly take 30–60s. */
-export const API_TIMEOUT_MS = 60_000
+/** Render free-tier cold starts commonly take 30–90s. */
+export const API_TIMEOUT_MS = 90_000
 const TOKEN_KEY = 'strollwise_admin_token'
 
 export function isLocalApiUrl(url = API_URL): boolean {
